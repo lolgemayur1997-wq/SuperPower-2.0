@@ -1,0 +1,1 @@
+docs: Add comprehensive architecture guide for SuperPower-2.0
